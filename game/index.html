@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>The Last Pass</title>
 <meta name="claude:search" content="A single-player endless-wave action game set in mythic Sparta. You fight as Perseus from behind the shoulder, holding a mountain pass beside King Leonidas and his Spartans against black-robed Persian waves and bosses. Painted bronze and crimson graphic-novel art, playable with keyboard and mouse or touch.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -10,7 +10,7 @@
 <style>
 :root{color-scheme:dark;--ink:#0f0b09;--cream:#e6d3ae;--dim:#a8936f;--gold:#c99b56;--red:#8e1d1c;--line:#6f5532;--t:Cinzel,"Trajan Pro",Georgia,serif;--b:"Cormorant Garamond",Georgia,serif}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;margin:0;overflow:hidden;background:var(--ink);color:var(--cream);font:500 18px/1.35 var(--b);-webkit-user-select:none;user-select:none;overscroll-behavior:none;touch-action:none}
+html,body{height:100%;margin:0;overflow:hidden;background:var(--ink);color:var(--cream);font:500 18px/1.35 var(--b);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:none;touch-action:none}
 canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
 button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -72,7 +72,7 @@ h1,h2{font-family:var(--t);font-weight:700;margin:0;line-height:1.05;text-wrap:b
 #combo{position:absolute;right:max(20px,env(safe-area-inset-right));top:29%;text-align:right;font:700 34px/1 var(--t);color:#f0b13c;opacity:0}#combo small{display:block;font:500 13px var(--t);color:var(--cream)}
 #splash{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden;opacity:0}#splash div{position:absolute;left:-10%;right:-10%;top:16%;height:62%;background:url(assets/wrath.jpg) 50% 30%/cover;clip-path:polygon(0 22%,100% 0,100% 78%,0 100%);border-block:4px solid #f0b13c}
 /* touch */
-#touch{position:absolute;inset:0;z-index:4;display:none;touch-action:none}.t #touch{display:block}
+#touch,#touch *{touch-action:none}#touch{position:absolute;inset:0;z-index:4;display:none;touch-action:none}.t #touch{display:block}
 #stick{position:absolute;width:124px;height:124px;border-radius:50%;border:2px solid #c99b5688;background:#0f0b0955;left:max(26px,env(safe-area-inset-left));bottom:max(24px,env(safe-area-inset-bottom))}#stick i{position:absolute;left:37px;top:37px;width:50px;height:50px;border-radius:50%;background:#8e1d1ccc;border:2px solid var(--gold)}
 #touch button{position:absolute;width:58px;height:58px;border-radius:50%;border:2px solid #c99b56bb;background:#140e0bb0;font:700 11px/1 var(--t);color:var(--cream);touch-action:none;text-shadow:0 1px 2px #000}#touch button.dn{background:#8e1d1c}#touch button:disabled,#touch .cd{opacity:.42}
 .t .slots{left:auto;right:auto;top:96px;bottom:auto;transform:scale(.62);transform-origin:0 0}.t #glory{display:none}.t .obj{right:calc(max(10px,env(safe-area-inset-right)) + 56px)}.t .por{width:58px;height:58px}.t #combo{top:112px;right:auto;left:124px;text-align:left;font-size:26px}
